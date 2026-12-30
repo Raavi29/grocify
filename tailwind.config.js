@@ -4,7 +4,7 @@ export default {
   darkMode: 'class', // theme toggled by a `dark` class on a wrapper element
   theme: {
     extend: {
-      colors: { brand: '#F97316' }, // the brief's orange accent
+      colors: { brand: '#F97316' }, // orange accent
       fontFamily: { sans: ['Poppins', 'Inter', 'system-ui', 'sans-serif'] },
       keyframes: {
         float: {
