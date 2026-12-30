@@ -9,7 +9,7 @@ export default function Navbar({ dark, onToggleTheme }) {
 
   function handleSearch(e) {
     e.preventDefault();
-    console.log('search:', query); // brief: search input should console.log the text
+    console.log('search:', query); // there is no search page yet
   }
 
   return (

@@ -1,8 +1,8 @@
-# React JS — Grocify homepage (course project)
+# Grocify
 
-The React course's final project: recreate the **Grocify** grocery homepage with
-**React + Tailwind CSS + Framer Motion**. This is a UI-recreation exercise about
-component design, responsive layout, and animation.
+The homepage of a grocery shop, built with **React, Tailwind CSS and Framer
+Motion**. It follows a design set by the course, so this is practice in
+components, responsive layout and animation, not an original design.
 
 ## Run it
 
@@ -12,7 +12,7 @@ npm run dev        # http://localhost:5173
 npm run build      # production build (verified to compile)
 ```
 
-## What's built (to the brief)
+## What's built
 
 - **`Navbar.jsx`** — sticky, responsive navbar: logo "Grocify Website", menu
   (Home / About Us / Process / Contact Us), a search bar that `console.log()`s
@@ -25,20 +25,15 @@ npm run build      # production build (verified to compile)
 - **Theme** — white background, orange accent `#F97316` (Tailwind `brand`
   color), Poppins/Inter font, smooth scrolling for the nav links.
 
-Folder structure matches the brief: `src/components/{Navbar,Hero}.jsx`,
-`src/assets/`, `src/App.jsx`, `src/main.jsx`.
+The code is in `src/components/{Navbar,Hero}.jsx`,
+`src/App.jsx` and `src/main.jsx`, with images in `src/assets/`.
 
 ## About the basket image
 
-The brief ships a `basket.png` in its assignment resources. This repo uses a
-hand-drawn **SVG placeholder** (`src/assets/basket.svg`) so the project builds
-without that download — drop the real PNG into `src/assets/` and point `Hero.jsx`
-at it to match the video exactly.
+The course's photo is not mine to share, so the basket is a simple drawn **SVG
+placeholder** (`src/assets/basket.svg`).
 
-## The 8 warm-up assignments
-
-Assignments 1–8 are smaller React exercises that build up to this project. The
-concepts, and where you can see each one working in this code:
+## React ideas, and where to see them in this code
 
 | Concept | Where it shows up |
 |---|---|
@@ -50,4 +45,6 @@ concepts, and where you can see each one working in this code:
 | Styling & responsiveness | Tailwind utility classes + `md:` breakpoints |
 | Animation | Framer Motion (`motion.div`, `whileHover`) + CSS keyframes |
 
-Nothing is submitted anywhere; this is a study build.
+## About this repo
+
+This is a worked project based on a Tutedude course, and I am still studying it. It is coursework, not original research, and nothing here was submitted to the course.
